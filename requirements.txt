@@ -1,0 +1,3 @@
+azure-functions>=1.24.0
+azure-functions-runtime>=1.0.0
+azure-functions-durable>=1.2.4
